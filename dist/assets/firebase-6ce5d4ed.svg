@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Firebase">
+  <rect width="64" height="64" rx="12" fill="#1B1B1B"/>
+  <path d="M18 42 L26 14 L34 32 Z" fill="#FFCA28"/>
+  <path d="M26 14 L46 42 L18 42 Z" fill="#FFA000"/>
+  <path d="M22 42 L32 22 L42 42 Z" fill="#FFC400"/>
+</svg>
