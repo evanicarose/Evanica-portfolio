@@ -171,40 +171,42 @@
 
 .carousel {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 16px;
-  position: relative;
+  gap: 12px;
+}
+
+.carouselStage {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
 }
 
 .carouselBtn {
   background: var(--color-primary);
   border: none;
   color: var(--color-text);
-  font-size: 48px;
-  width: 50px;
-  height: 50px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  transition: all 0.3s ease;
-  line-height: 1;
+  display: grid;
+  place-items: center;
   padding: 0;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.carouselBtn svg {
+  display: block;
+  width: 20px;
+  height: 20px;
 }
 
 .carouselBtn:hover {
   background: var(--color-secondary);
-  transform: scale(1.1);
-}
-
-.carouselContent {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
+  transform: scale(1.08);
 }
 
 .carouselImage {
@@ -282,33 +284,38 @@
 
 .lightboxBtn {
   position: absolute;
+  top: 50%;
   background: var(--color-primary);
   border: none;
   color: var(--color-text);
-  font-size: 64px;
-  width: 60px;
-  height: 60px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
   cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.3s ease;
-  line-height: 1;
+  display: grid;
+  place-items: center;
   padding: 0;
+  transform: translateY(-50%);
+  transition: background 0.3s ease, transform 0.3s ease;
 }
 
-.lightboxBtn:first-of-type {
+.lightboxBtn svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.lightboxBtnPrev {
   left: 32px;
 }
 
-.lightboxBtn:last-of-type {
+.lightboxBtnNext {
   right: 32px;
 }
 
 .lightboxBtn:hover {
   background: var(--color-secondary);
-  transform: scale(1.1);
+  transform: translateY(-50%) scale(1.08);
 }
 
 .lightboxClose {
@@ -337,14 +344,19 @@
 }
 
 @media (max-width: 800px) {
-  .carousel {
-    flex-direction: column;
+  .carouselStage {
+    grid-template-columns: 36px minmax(0, 1fr) 36px;
+    gap: 12px;
   }
 
   .carouselBtn {
-    width: 40px;
-    height: 40px;
-    font-size: 36px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .carouselBtn svg {
+    width: 16px;
+    height: 16px;
   }
 
   .gallery {
@@ -354,14 +366,18 @@
   .lightboxBtn {
     width: 40px;
     height: 40px;
-    font-size: 48px;
   }
 
-  .lightboxBtn:first-of-type {
+  .lightboxBtn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .lightboxBtnPrev {
     left: 16px;
   }
 
-  .lightboxBtn:last-of-type {
+  .lightboxBtnNext {
     right: 16px;
   }
 

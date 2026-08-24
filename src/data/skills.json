@@ -8,31 +8,47 @@
     "imageSrc": "skills/css.png"
   },
   {
+    "title": "JavaScript",
+    "imageSrc": "skills/javascript.svg"
+  },
+  {
+    "title": "TypeScript",
+    "imageSrc": "skills/typescript.svg"
+  },
+  {
     "title": "React",
     "imageSrc": "skills/react.png"
+  },
+  {
+    "title": "Next.js",
+    "imageSrc": "skills/nextjs.svg"
   },
   {
     "title": "Node",
     "imageSrc": "skills/node.png"
   },
   {
-    "title": "Figma",
-    "imageSrc": "skills/figma.png"
-  },
-  {
-    "title": "php",
-    "imageSrc": "skills/php.png"
-  },
-  {
-    "title": "phpsql",
-    "imageSrc": "skills/phpmyadmin.png"
-  },
-  {
     "title": "Python",
     "imageSrc": "skills/python.png"
   },
   {
+    "title": "PHP",
+    "imageSrc": "skills/php.png"
+  },
+  {
+    "title": "MySQL",
+    "imageSrc": "skills/phpmyadmin.png"
+  },
+  {
+    "title": "Firebase",
+    "imageSrc": "skills/firebase.svg"
+  },
+  {
     "title": "AWS",
     "imageSrc": "skills/aws.png"
+  },
+  {
+    "title": "Figma",
+    "imageSrc": "skills/figma.png"
   }
 ]

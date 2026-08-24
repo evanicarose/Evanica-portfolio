@@ -1,23 +1,86 @@
 [
   {
-    "role": "Quality Assurance Specialist",
-    "organisation": "Samahan SysDev",
-    "startDate": "February, 2025",
+    "role": "Full-Stack Developer",
+    "organisation": "ES1M",
+    "startDate": "March 2026",
     "endDate": "Present",
-    "imageSrc": "history/sysdev.jpg"
+    "imageSrc": "history/esim.jpeg",
+    "experiences": [
+      "Built a cross-platform Expo (React Native) and TypeScript app for iOS and Android.",
+      "Created the admin dashboard and landing page in React, with Firestore and Firebase Auth.",
+      "Designed Firebase schemas, security rules, and QA coverage across web and mobile."
+    ]
   },
   {
-    "role": "Front-end Developer and QA Specialist (SAMAHAN Website)",
-    "organisation": "Samahan SysDev",
-    "startDate": "March, 2025",
-    "endDate": "Present",
-    "imageSrc": "history/sysdev.jpg"
+    "role": "Front-End Developer",
+    "organisation": "Tactiv Studios",
+    "startDate": "March 2026",
+    "endDate": "June 2026",
+    "imageSrc": "history/tactiv.jpg",
+    "experiences": [
+      "Built responsive UIs for real estate, HRMS, and inventory applications.",
+      "Moved legacy components to TypeScript and shipped modular AngularJS and SCSS dashboards.",
+      "Integrated Python APIs and stepped into backend work when needed to keep features moving."
+    ]
   },
   {
-    "role": "Full-Stack Developer Intern (HRMS System)",
+    "role": "Full-Stack Developer and Project Manager",
+    "organisation": "Talikala Inc.",
+    "startDate": "August 2025",
+    "endDate": "August 2025",
+    "imageSrc": "history/talikala.jpg",
+    "experiences": [
+      "Designed Figma wireframes and split work into components for the donation platform.",
+      "Built the donor experience and integrated PayMongo for secure donations.",
+      "Architected a serverless AWS backend for availability, scale, and cost efficiency."
+    ]
+  },
+  {
+    "role": "Full-Stack Developer",
     "organisation": "Infinity Hub",
-    "startDate": "June, 2025",
-    "endDate": "July, 2025",
-    "imageSrc": "history/manpro.jpeg"
+    "startDate": "May 2025",
+    "endDate": "June 2025",
+    "imageSrc": "history/manpro.jpeg",
+    "experiences": [
+      "Designed the UI/UX for performance evaluation in the ManPro application.",
+      "Implemented the feature with a PHP Laravel backend and React frontend.",
+      "Handled Git documentation, manual UI testing, and QA based on feedback."
+    ]
+  },
+  {
+    "role": "Quality Assurance Specialist",
+    "organisation": "ADTO Website",
+    "startDate": "April 2025",
+    "endDate": "April 2025",
+     "imageSrc": "history/sysdev.jpg",
+    "experiences": [
+      "Led QA for a multi-organization event ticketing platform.",
+      "Tested browse, checkout, and confirmation flows and tracked UI and functional bugs.",
+      "Worked with developers to reproduce issues and validate fixes before release."
+    ]
+  },
+  {
+    "role": "Front-End and QA Specialist",
+    "organisation": "SAMAHAN SysDev",
+    "startDate": "March 2025",
+    "endDate": "March 2025",
+    "imageSrc": "history/sysdev.jpg",
+    "experiences": [
+      "Built front-end features for the SysDev site, including Contact Us.",
+      "Integrated APIs to create and manage contact form submissions.",
+      "Tested usability and helped resolve bugs across frontend and backend."
+    ]
+  },
+  {
+    "role": "Full-Stack Developer",
+    "organisation": "Kapitan Sisig",
+    "startDate": "April 2024",
+    "endDate": "April 2024",
+    "imageSrc": "history/kapSisig.jpg",
+    "experiences": [
+      "Built a PHP and MySQL POS to automate in-store sales.",
+      "Added inventory tracking for ingredients and dry goods, including unit conversions.",
+      "Kept sales and stock in sync and fixed frontend and backend issues."
+    ]
   }
 ]

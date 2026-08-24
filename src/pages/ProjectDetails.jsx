@@ -5,6 +5,19 @@ import projects from "../data/projects.json"; // Note: path relative to src/page
 import { getImageUrl, slugify } from "../utils";
 import styles from "./ProjectDetails.module.css";
 
+const ChevronIcon = ({ direction }) => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <path
+      d={direction === "prev" ? "M15 6l-6 6 6 6" : "M9 6l6 6-6 6"}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.25"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </svg>
+);
+
 export const ProjectDetails = () => {
   const { slug } = useParams();
   const project = projects.find((p) => slugify(p.title) === slug);
@@ -125,43 +138,43 @@ export const ProjectDetails = () => {
         <section className={styles.gallery}>
           <h3 className={styles.galleryTitle}>Project Gallery</h3>
           <div className={styles.carousel}>
-            <button
-              className={styles.carouselBtn}
-              onClick={handlePrevImage}
-              aria-label="Previous image"
-            >
-              ‹
-            </button>
-            <div className={styles.carouselContent}>
+            <div className={styles.carouselStage}>
+              <button
+                className={`${styles.carouselBtn} ${styles.carouselBtnPrev}`}
+                onClick={handlePrevImage}
+                aria-label="Previous image"
+              >
+                <ChevronIcon direction="prev" />
+              </button>
               <img
                 src={getImageUrl(project.gallery[currentImageIndex].src)}
                 alt={project.gallery[currentImageIndex].caption}
                 className={styles.carouselImage}
                 onClick={() => openLightbox(currentImageIndex)}
               />
-              <p className={styles.carouselCaption}>
-                {project.gallery[currentImageIndex].caption}
-              </p>
-              <div className={styles.carouselIndicators}>
-                {project.gallery.map((_, index) => (
-                  <button
-                    key={index}
-                    className={`${styles.indicator} ${
-                      index === currentImageIndex ? styles.indicatorActive : ""
-                    }`}
-                    onClick={() => setCurrentImageIndex(index)}
-                    aria-label={`Go to image ${index + 1}`}
-                  />
-                ))}
-              </div>
+              <button
+                className={`${styles.carouselBtn} ${styles.carouselBtnNext}`}
+                onClick={handleNextImage}
+                aria-label="Next image"
+              >
+                <ChevronIcon direction="next" />
+              </button>
             </div>
-            <button
-              className={styles.carouselBtn}
-              onClick={handleNextImage}
-              aria-label="Next image"
-            >
-              ›
-            </button>
+            <p className={styles.carouselCaption}>
+              {project.gallery[currentImageIndex].caption}
+            </p>
+            <div className={styles.carouselIndicators}>
+              {project.gallery.map((_, index) => (
+                <button
+                  key={index}
+                  className={`${styles.indicator} ${
+                    index === currentImageIndex ? styles.indicatorActive : ""
+                  }`}
+                  onClick={() => setCurrentImageIndex(index)}
+                  aria-label={`Go to image ${index + 1}`}
+                />
+              ))}
+            </div>
           </div>
         </section>
       )}
@@ -175,14 +188,14 @@ export const ProjectDetails = () => {
             ×
           </button>
           <button
-            className={styles.lightboxBtn}
+            className={`${styles.lightboxBtn} ${styles.lightboxBtnPrev}`}
             onClick={(e) => {
               e.stopPropagation();
               handlePrevImage();
             }}
             aria-label="Previous image"
           >
-            ‹
+            <ChevronIcon direction="prev" />
           </button>
           <img
             src={getImageUrl(project.gallery[currentImageIndex].src)}
@@ -191,14 +204,14 @@ export const ProjectDetails = () => {
             onClick={(e) => e.stopPropagation()}
           />
           <button
-            className={styles.lightboxBtn}
+            className={`${styles.lightboxBtn} ${styles.lightboxBtnNext}`}
             onClick={(e) => {
               e.stopPropagation();
               handleNextImage();
             }}
             aria-label="Next image"
           >
-            ›
+            <ChevronIcon direction="next" />
           </button>
         </div>
       )}
